@@ -25,7 +25,7 @@ from processing import (
     photo_to_video, format_srt_for_display, ms_to_srt_time, lines_to_srt,
 )
 
-TOKEN = "СЮДА_ВАШ_ТОКЕН"
+TOKEN = "8821262490:AAEHa1yLqLyLSa2sxo-eRifcSAcTNqg-IQA"
 
 # ─── Keyboards ─────────────────────────────────────────────────────────────────
 

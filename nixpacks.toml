@@ -1,0 +1,11 @@
+[phases.setup]
+nixPkgs = ["python312", "python312Packages.pip", "ffmpeg", "python312Packages.openai-whisper", "dejavu_fonts"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt"]
+
+[phases.build]
+cmds = ["echo 'No build step'"]
+
+[start]
+cmd = "python bot.py"
